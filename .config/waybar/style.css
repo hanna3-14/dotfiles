@@ -9,8 +9,8 @@
 
 window#waybar {
 	background: transparent;
-	background-color: @crust;
-	color: @overlay0;
+	background-color: @black;
+	color: @green;
 	transition-property: background-color;
 	transition-duration: 0.1s;
 	border-bottom: 1px solid @overlay1;
@@ -39,19 +39,19 @@ button:hover {
 }
 
 #workspaces button.focused {
-	background-color: rgba(0, 0, 0, 0.3);
-	color: @rosewater;
-	border-top: 2px solid @rosewater;
+	background-color: @pink;
+	color: @pink;
+	border-top: 2px solid @pink;
 }
 
 #workspaces button.active {
-	background-color: rgba(0, 0, 0, 0.3);
-	color: @mauve;
-	border-top: 2px solid @mauve;
+	background-color: @dry-green;
+	color: @black;
+	border-top: 2px solid @black;
 }
 
 #workspaces button.urgent {
-	background-color: #eb4d4b;
+	background-color: @orange;
 }
 
 #backlight,
@@ -75,8 +75,8 @@ button:hover {
 }
 
 #backlight {
-	color: @teal;
-	border-bottom: 2px solid @teal;
+	color: @orange;
+	border-bottom: 2px solid @orange;
 }
 
 #custom-brightness {
@@ -85,8 +85,8 @@ button:hover {
 }
 
 #bluetooth {
-	color: @blue;
-	border-bottom: 2px solid @blue;
+	color: @turquise;
+	border-bottom: 2px solid @turquise;
 }
 
 #pulseaudio {
@@ -145,13 +145,13 @@ button:hover {
 }
 
 #clock {
-	color: @maroon;
-	border-bottom: 2px solid @maroon;
+	color: @berry;
+	border-bottom: 2px solid @berry;
 }
 
 #clock.date {
-	color: @mauve;
-	border-bottom: 2px solid @mauve;
+	color: @berry;
+	border-bottom: 2px solid @berry;
 }
 
 /* If workspaces is the leftmost module, omit left margin */
